@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101113">
+  <title>Вираж — шиномонтаж в Москве</title>
+  <meta name="description" content="Сезонная замена шин, балансировка, ремонт проколов и хранение шин в Москве. Рассчитайте стоимость для колёс R13–R22.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Вираж — шиномонтаж в Москве">
+  <meta property="og:description" content="Сезонная замена, балансировка, ремонт и хранение шин. Рассчитайте стоимость работ для своего автомобиля.">
+  <meta property="og:image" content="https://bigben-long.github.io/virazh/assets/preview.jpg">
+  <meta property="og:url" content="https://bigben-long.github.io/virazh/">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/oswald-cyrillic-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/font.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+  <script defer src="spin.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.25"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7.3 7.3 0 0 0 10 10Z"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></symbol>
+    <symbol id="rotate" viewBox="0 0 32 32"><path d="M7 10C3.9 11.3 2 13.2 2 15.5 2 19.7 8.3 23 16 23s14-3.3 14-7.5S23.7 8 16 8h-3m4-4-4 4 4 4"/><path d="m12 18.5 4 4.5-4 4.5"/></symbol>
+    <symbol id="timer" viewBox="0 0 48 48"><path d="M10 16a17 17 0 1 1-1 19M20 4h10m-5 0v5m12 5 4-4M25 14v2m12 10h-2M25 38v-2m0-10 6-7M3 21h10M1 27h10m-6 6h7"/><circle cx="25" cy="26" r="1.5"/></symbol>
+    <symbol id="rim" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="14"/><circle cx="24" cy="24" r="4"/><path d="m20 11 2.5 9.5m5-10L26 20m11 1-9 3m9 6-10-4m6 8-7-7m0 11-2-10m-8 7 6-8m-11 0 9-2m-9-6 9 3"/></symbol>
+    <symbol id="car" viewBox="0 0 48 48"><path d="m8 20 4-10q.5-2 4-2h16q3.5 0 4 2l4 10 3 4v13q0 3-3 3h-3q-3 0-3-3v-2H14v2q0 3-3 3H8q-3 0-3-3V24ZM8 20h32M3 18h5m32 0h5M5 33l9 2m20 0 9-2M10 26l6 1m16 0 6-1m-18 4h8"/></symbol>
+    <symbol id="tag" viewBox="0 0 48 48"><path d="M5 8q0-3 3-3h16l19 19q2 2 0 4L28 43q-2 2-4 0L5 24Z"/><circle cx="14" cy="14" r="3"/><path d="m20 27 9-9 4 4q4 4 0 7t-7-1l-4-4m-3 1 6 6"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Вираж, на главную">Вираж</a>
+      <nav id="nav" aria-label="Навигация">
+        <a href="#services">Услуги</a>
+        <a href="#prices">Цены</a>
+        <a href="#about">О сервисе</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+      <div class="tools">
+        <span class="hours"><svg><use href="#clock"/></svg>Ежедневно 8:00–22:00</span>
+        <button id="theme" class="round" type="button" aria-label="Включить светлую тему">
+          <svg><use href="#sun"/></svg>
+        </button>
+        <button id="menu" class="round" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="opening" aria-label="Шиномонтаж">
+      <div class="hero">
+        <div class="wrap stage">
+          <div class="copy">
+            <h1>Шиномонтаж<br><span>в Москве</span></h1>
+            <p>Замена шин, балансировка и ремонт колёс для&nbsp;легковых автомобилей и&nbsp;внедорожников.</p>
+            <div class="actions">
+              <a class="ts-button" href="#prices">Рассчитать стоимость<svg><use href="#arrow"/></svg></a>
+              <a class="more" href="#services">Все услуги<svg><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+          <div class="visual">
+            <div class="tracks" aria-hidden="true"></div>
+            <button type="button" id="spin" aria-label="Раскрутить колесо">
+              <span class="wheel">
+                <img src="assets/wheel.webp" alt="Спортивная шина на графитовом литом диске" width="1254" height="1254" fetchpriority="high" draggable="false">
+                <canvas aria-hidden="true" hidden></canvas>
+              </span>
+              <span class="hint"><svg><use href="#rotate"/></svg>Крутить колесо</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <ul class="wrap benefits">
+        <li><svg><use href="#timer"/></svg><div><b>От 30 минут</b>На смену комплекта</div></li>
+        <li><svg><use href="#rim"/></svg><div><b>R13 – R22</b>Диаметр дисков</div></li>
+        <li><svg><use href="#car"/></svg><div><b>Легковые и SUV</b>Типы автомобилей</div></li>
+        <li><svg><use href="#tag"/></svg><div><b>От 2 400 ₽</b>За четыре колеса</div></li>
+      </ul>
+    </section>
+    <section class="wrap space" id="services">
+      <h2>Наши услуги</h2>
+      <div class="cards">
+        <a href="#prices" data-service="change"><div class="photo"></div><h3>Замена шин</h3><span>от 2 400 ₽ / 4 колеса</span><svg><use href="#arrow"/></svg></a>
+        <a href="#prices" data-service="balance"><div class="photo"></div><h3>Балансировка</h3><span>от 400 ₽ / колесо</span><svg><use href="#arrow"/></svg></a>
+        <a href="#prices" data-service="repair"><div class="photo"></div><h3>Ремонт прокола</h3><span>от 800 ₽ / колесо</span><svg><use href="#arrow"/></svg></a>
+        <a href="#prices" data-service="store"><div class="photo"></div><h3>Хранение шин</h3><span>от 3 000 ₽ / сезон</span><svg><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section id="prices">
+      <div class="wrap space">
+        <h2>Расчёт стоимости</h2>
+        <form class="calculator">
+          <div class="fields">
+            <label for="service">Услуга</label>
+            <select id="service">
+              <option value="change">Замена шин</option>
+              <option value="balance">Балансировка</option>
+              <option value="repair">Ремонт прокола</option>
+              <option value="store">Хранение шин</option>
+            </select>
+            <fieldset id="vehicle"><legend>Тип автомобиля</legend>
+              <label><input type="radio" name="vehicle" value="car" checked>Легковой</label>
+              <label><input type="radio" name="vehicle" value="suv">Кроссовер / SUV</label>
+            </fieldset>
+            <fieldset id="size"><legend>Диаметр диска</legend></fieldset>
+          </div>
+          <div class="bill" aria-live="polite">
+            <h3 id="summary"></h3>
+            <output id="total"></output>
+            <p id="unit"></p>
+            <p id="description"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+    <section class="wrap space shop" id="about">
+      <img src="assets/workshop.webp" width="1536" height="1024" fetchpriority="low" alt="Мастер устанавливает колесо в шинном центре">
+      <div>
+        <h2>О сервисе</h2>
+        <p>В «Вираже» каждый комплект проходит через руки одного мастера. Он осматривает шины и диски, согласует с вами стоимость и берётся за работу.</p>
+        <p>Если в протекторе застрял саморез или на диске есть вмятина, покажем повреждение и обсудим варианты. Дополнительные работы начинаем только с вашего согласия.</p>
+        <a class="more" href="#faq">Частые вопросы<svg><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section class="wrap space questions" id="faq">
+      <h2>Частые вопросы</h2>
+      <div>
+        <details><summary>Что входит в стоимость замены шин?</summary><p>Снимаем колёса, меняем шины на дисках, балансируем колёса и устанавливаем их обратно. В калькуляторе указана сумма за весь комплект из четырёх колёс.</p></details>
+        <details><summary>Как узнать диаметр диска?</summary><p>Посмотрите на маркировку сбоку шины. Например, в надписи 205/55 R16 последние две цифры обозначают диаметр диска в дюймах. Для такой шины в калькуляторе выберите R16.</p></details>
+        <details><summary>Сколько времени занимает шиномонтаж?</summary><p>На замену четырёх шин уходит от 30 минут. На больших дисках и низкопрофильных шинах работа может занять больше времени. Мастер уточнит срок после осмотра.</p></details>
+        <details><summary>Можно оставить шины до следующего сезона?</summary><p>Да, на хранение принимаем комплект из четырёх шин без дисков на срок до шести месяцев. Перед отправкой на склад осматриваем и маркируем каждую шину.</p></details>
+        <details><summary>Вы работаете в выходные?</summary><p>Да, мастерская открыта каждый день с 8:00 до 22:00 по московскому времени.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap"><a class="brand" href="#top">Вираж</a><span>Шиномонтаж в Москве</span><a class="more" href="#top">Наверх<svg><use href="#arrow"/></svg></a></div>
+  </footer>
+</body>
+</html>
